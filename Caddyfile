@@ -1,0 +1,11 @@
+georally.world {
+	reverse_proxy georally-web:80
+}
+
+www.georally.world {
+	redir https://georally.world{uri} permanent
+}
+
+exam.georally.world {
+	reverse_proxy exam-web:80
+}
